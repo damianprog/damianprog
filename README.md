@@ -14,6 +14,10 @@ Next.js App Router · Server Actions · Prisma + Postgres · Auth.js · Zustand 
 A book library app: search books via the Google Books API and manage the ones you've read.
 React · TypeScript · Vite · Material UI · Firebase · React Router
 
+**[GameShelf](https://github.com/damianprog/gameshelf)** · 🚧 in progress
+A personal game backlog with a deal finder: track what you're playing and spot discounts via the CheapShark API, with runtime validation of every API response.
+React · TypeScript (strict) · Vite · Zod · CSS Modules
+
 ## How I practice
 
 - **[senior-fe-prep-challenges](https://github.com/damianprog/senior-fe-prep-challenges)**: JS/TS mechanics from scratch (`debounce`, `throttle`, `deepClone`, a Promise implementation, prototypes)
